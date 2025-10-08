@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio by Tailwind css</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="p-10 bg-white text-gray-900">
+    <nav
+      class="flex flex-wrap items-center justify-between py-6 px-8 bg-orange-200 rounded-lg"
+    >
+      <div class="text-3xl text-orange-800 font-bold">
+        <a>Swarnim Priya</a>
+      </div>
+
+      <div class="block md:hidden">
+        <button id="menu-btn" class="text-2xl">☰</button>
+      </div>
+
+      <div
+        id="menu"
+        class="w-full md:w-auto md:flex md:items-center hidden md:block"
+      >
+        <ul class="flex flex-col md:flex-row md:space-x-8 text-lg">
+          <li>
+            <a
+              href="https://swaraportfolio.netlify.app/portfolio.html"
+              class="block py-2 hover:text-orange-700"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/SwarnimPriya/SwarnimPriya.github.io"
+              class="block py-2 hover:text-orange-700"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a
+              href="swarnimpriya321@gmail.com"
+              class="block py-2 hover:text-orange-700"
+              >Contact</a
+            >
+          </li>
+        </ul>
+
+        <div class="mt-4 md:mt-0 md:ml-6">
+          <a
+            href="mailto:swarnimpriya321@gmail.com"
+            class="bg-green-800 text-white px-4 py-2 rounded hover:bg-orange-700"
+            >Get in Touch</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!------------------------------------------------------------------------------>
+    <section
+      class="flex flex-col-reverse md:flex-row items-center justify-between py-16 gap-10"
+    >
+      <div class="max-w-lg">
+        <h2 class="text-orange-700 font-bold text-xl">Hello, I'm</h2>
+        <h1 class="font-bold text-4xl md:text-5xl mt-2">Swarnim priya</h1>
+        <h2 class="text-orange-700 font-semibold text-xl mt-2">
+          Elecrical Engineer with a Passion for Technology
+        </h2>
+
+        <p class="mt-4 text-gray-700 leading-relaxed">
+          I am from Muzaffarpur.I have recently completed my B.Tech in
+          Electrical Engg. from GEC Vaishali. Following my graduation,I
+          successfully completed SAP ABAP training from BIPARD Skill Park,
+          Patna.
+        </p>
+
+        <div class="flex gap-4 mt-6">
+          <a
+            href="https://your-projects-link.com"
+            target="_blank"
+            class="bg-orange-600 text-white px-5 py-2 rounded hover:bg-orange-700"
+            >My Projects</a
+          >
+          <a
+            href="https://www.linkedin.com/in/swarnimpriya/"
+            target="_blank"
+            class="border border-orange-600 text-orange-600 px-5 py-2 rounded hover:bg-orange-600 hover:text-white"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+
+      <img
+        src="img/img1.png1.jpg"
+        alt="Profile"
+        class="w-74 h-74 object-cover rounded-full shadow-lg border-2 border-gray-700 -ml-6"
+      />
+    </section>
+
+    <!------------------------------------------------------------->
+    <section class="py-12">
+      <h2 class="text-3xl font-bold text-center mb-8">My Projects</h2>
+      <div class="space-y-12">
+        <!-- 1 ---->
+        <div
+          class="flex flex-col md:flex-row items-center bg-gray-100 rounded-lg p-6 shadow-md"
+        >
+          <div class="md:w-1/2">
+            <h3 class="text-2xl font-semibold mb-2">Change Text Color</h3>
+            <p class="text-gray-700 mb-4">
+              This simple web project lets users change text color by clicking
+              color buttons. Built with HTML, CSS, and JavaScript.
+            </p>
+
+            <a
+              href="https://github.com/SwarnimPriya/Task-0/blob/main/color.html"
+              class="text-orange-600 font-semobold hover:underline"
+              >View Project</a
+            >
+          </div>
+          <div class="md:w-1/2 mt-10 md:mt-0">
+            <img
+              src="img/change-text-image.jpg.png"
+              alt="Project 1"
+              class="rounded-lg w-full shadow-md"
+            />
+          </div>
+        </div>
+        <!--2-->
+        <div
+          class="flex flex-col md:flex-row-reverse items-center bg-gray-100 rounded-lg p-6 shadow-md"
+        >
+          <div class="md:w-1/2">
+            <h3 class="text-2xl font-semibold mb-2 pl-6">Toggle Light Bulb</h3>
+
+            <p class="text-gray-700 mb-4 ml-6">
+              A beginner project using DOM manipulation and event handling to
+              toggle a bulb image between ON and OFF states.
+            </p>
+            <a
+              href="https://github.com/SwarnimPriya/Task-0/blob/main/bulb.html"
+              class="text-orange-600 font-semibold hover:underline pl-6"
+              >View Details</a
+            >
+          </div>
+
+          <div class="md:w-1/2 mt-6 md:mt-0">
+            <img
+              src="img/toggle-bulb-image.png"
+              alt="Project 2"
+              class="rounded-lg w-full shadow-md"
+            />
+          </div>
+        </div>
+
+        <!--3-->
+
+        <div
+          class="flex flex-col md:flex-row items-center bg-gray-100 rounded-lg p-6 shadow-md"
+        >
+          <div class="md:w-1/2">
+            <h3 class="text-2xl font-semibold mb-2">Digital Clock</h3>
+            <p class="text-gray-700 mb-4">
+              Displays current time using JavaScript Date object and updates in
+              real-time. Great for learning DOM manipulation.
+            </p>
+            <a
+              href="https://github.com/SwarnimPriya/Task-0/blob/main/digital-clock.html"
+              class="text-orange-600 font-semibold hover:underline"
+              >View projects</a
+            >
+          </div>
+          <div class="card-image">
+            <img
+              src="img/digital-clock.png"
+              alt="project-3"
+              class="rounded-lg w-full shadow-md"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <script>
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        document.getElementById("menu").classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
